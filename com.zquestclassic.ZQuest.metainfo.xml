@@ -49,7 +49,7 @@
     <release version="2.55.19" date="2026-12-01">
       <url type="details">https://zquestclassic.com/releases/2.55.19/</url>
       <description>
-        <p>The editor can step back and forward through recently viewed screens with the mouse side buttons, and hotkeys can be bound to mouse buttons. Accented letters and symbols in older quests' text draw correctly again. Also fixes many crashes and memory leaks, including a startup crash with some gamepads, crashes from long file names, and several ZScript JIT bugs.</p>
+        <p>Now available for arm64 (aarch64) devices. The editor can step back and forward through recently viewed screens with the mouse side buttons, and hotkeys can be bound to mouse buttons. Accented letters and symbols in older quests' text draw correctly again. Also fixes many crashes and memory leaks, including a startup crash with some gamepads, crashes from long file names, and several ZScript JIT bugs.</p>
       </description>
     </release>
     <release version="2.55.18" date="2026-11-19">
