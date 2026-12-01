@@ -34,7 +34,7 @@ modules:
       - -D CMAKE_CXX_COMPILER=clang++
       # - -D ZC_OFFICIAL=1
       # - -D ZC_VERSION=2.55.13
-      - -D RELEASE_TAG=2.55.18
+      - -D RELEASE_TAG=2.55.19
       - -D RELEASE_CHANNEL=2.55
       - -D REPO=ZQuestClassic/ZQuestClassic
       - -D FETCHCONTENT_SOURCE_DIR_SDL2=../deps/sdl2
@@ -69,15 +69,15 @@ modules:
       # Git LFS files under resources/, at the same commit as the zquest source.
       # The sha256 is the LFS object id. check_deps.py verifies this list.
       - type: file
-        url: https://media.githubusercontent.com/media/ZQuestClassic/ZQuestClassic/a040a2b14dc23012234f0abc0e5f225a0921e9d7/resources/quests/examples/255example.qst
+        url: https://media.githubusercontent.com/media/ZQuestClassic/ZQuestClassic/4c23927674461cedb6ba5d06d68885056212ae0d/resources/quests/examples/255example.qst
         sha256: 5a29c4e221bd78eb54b29202c0e173c62a5e048f535ff2cc965139e57a7fd314
         dest: resources/quests/examples
       - type: file
-        url: https://media.githubusercontent.com/media/ZQuestClassic/ZQuestClassic/a040a2b14dc23012234f0abc0e5f225a0921e9d7/resources/quests/the_deep.qst
+        url: https://media.githubusercontent.com/media/ZQuestClassic/ZQuestClassic/4c23927674461cedb6ba5d06d68885056212ae0d/resources/quests/the_deep.qst
         sha256: e37f20e41b90586575097214e01b96aa68c4b5c6b7eadfde781157311a640074
         dest: resources/quests
       - type: file
-        url: https://media.githubusercontent.com/media/ZQuestClassic/ZQuestClassic/a040a2b14dc23012234f0abc0e5f225a0921e9d7/resources/tilesets/cambria.qst
+        url: https://media.githubusercontent.com/media/ZQuestClassic/ZQuestClassic/4c23927674461cedb6ba5d06d68885056212ae0d/resources/tilesets/cambria.qst
         sha256: e8a51ae35496cec128b36ca7492d0e79fa32241645493368188f9b8401151a27
         dest: resources/tilesets
       - type: git
@@ -87,7 +87,7 @@ modules:
         dest: deps/sdl2
       - type: git
         url: https://github.com/connorjclark/allegro5
-        commit: 9780b84a313d459baaf79f7cc493f6f975ac50f9
+        commit: 1d6f369ca6d1fbbe6aee43c7d73bd0a552539211
         dest: deps/allegro5
       - type: git
         url: https://github.com/libgme/game-music-emu
@@ -126,14 +126,6 @@ modules:
         url: https://github.com/nlohmann/json/releases/download/v3.11.3/json.tar.xz
         sha256: d6c65aca6b1ed68e7a182f4757257b107ae403032760ed6ef121c9d55e81757d
         dest: deps/json
-      # Backport of the upstream fix for standalone saves ignoring the quest path
-      # given on the command line. Remove when updating to 2.55.19.
-      - type: patch
-        path: patches/standalone-quest-path.patch
-      # Backport of the upstream fix for leaving out the licenses of the
-      # dependencies in deps/. Remove when updating to 2.55.19.
-      - type: patch
-        path: patches/package-licenses.patch
 
   - name: files
     buildsystem: simple
