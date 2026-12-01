@@ -53,8 +53,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ZQuestClassic/ZQuestClassic
-        commit: a040a2b14dc23012234f0abc0e5f225a0921e9d7
-        tag: 2.55.18
+        commit: 4c23927674461cedb6ba5d06d68885056212ae0d
+        tag: 2.55.19
         # flatpak-external-data-checker opens a PR for new 2.55.x releases.
         # It does not update RELEASE_TAG or the dependency sources, so the
         # check-deps workflow lists what else needs changing.
